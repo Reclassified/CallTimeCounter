@@ -3,6 +3,8 @@
  * @author Reclassified,QWERT, KingGamingYT
  * @description Shows how much time you are in a voice chat.
  * @version 1.1.0
+ * @source https://github.com/Reclassified/CallTimeCounter
+ * @updateUrl https://raw.githubusercontent.com/Reclassified/CallTimeCounter/refs/heads/main/CallTimeCounter.plugin.js
  */
 
 const PLUGIN = "CallTimeCounter";
